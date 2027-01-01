@@ -1,4 +1,4 @@
-# Thiết kế Mạng Doanh nghiệp sử dụng Định tuyến Động OSPF Đa vùng (HUKCARE)
+# Thiết kế Mạng Doanh nghiệp sử dụng Định tuyến Động OSPF Đa vùng
 
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-9.0-1BA0D7?logo=cisco&logoColor=white)
 ![Routing](https://img.shields.io/badge/Routing-Multi--Area%20OSPF-blue)
