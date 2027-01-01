@@ -1,0 +1,26 @@
+# Reports, assignment prompt & slides kept locally
+*.doc
+*.docx
+*.pdf
+*.pptx
+
+# Raw LaTeX source (clean images/ are tracked instead)
+File báo cáo (Source code Latex)/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+~$*
